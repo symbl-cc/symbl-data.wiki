@@ -1,1 +1,3 @@
-Welcome to the unicode-table-data wiki!
+# Data for unicode-table.com
+
+[[Документация на русском|ru-index]]
