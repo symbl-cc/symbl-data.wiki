@@ -1,6 +1,6 @@
 ## Data and unicode-table.com localisation
 
-This is repository of [Unicode Character Table](http://unicode-table.com/ru/).
+This is repository of [Unicode Character Table](http://unicode-table.com/en/).
 
 You can help our project with one of the following ways:
 
@@ -38,7 +38,7 @@ You can help our project with one of the following ways:
 
 Например, раздел «Кириллица» занимает диапазон символов с `0400` до `04FF`, относится к алфавитам и используется, допустим, в трёх языках: русском, украинском и болгарском. Такие данные, как «диапазон», «тип», «языки» и «страны» описаны один раз в файле `data/sections.txt`.
 
-Название же этого раздела на различных языках: «кириллица» (рус.), «cyrillic» (англ.), «kyrillisch» (нем.) и его описания хранятся в каталоге с локализациями. В `loc/ru/sections.txt` - русская локализация, `loc/en/sections.txt` - английская и т.д.
+Название же этого раздела на различных языках: «кириллица» (рус.), «cyrillic» (англ.), «kyrillisch» (нем.) и его описания хранятся в каталоге с локализациями. В `loc/ru/sections.txt` — русская локализация, `loc/en/sections.txt` — английская и т.д.
 
 ## Файлы локализации
 
