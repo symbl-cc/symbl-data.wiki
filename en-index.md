@@ -14,45 +14,46 @@ You can help our project with one of the following ways:
 
 ## How to make changes
 
-Если вы разбираетесь в git и имеете аккаунт на github, вы можете [сделать fork](https://help.github.com/articles/fork-a-repo) нашего репозитория, внести изменения и прислать нам `pull request`.
+If you know git and have an account on github.com, you can [fork a repo](https://help.github.com/articles/fork-a-repo), make changes and sent `pull request`.
 
-Если же вы не знаете, что означают все эти слова, вы просто можете скачать [архив с последней версией](https://github.com/unicode-table/unicode-table-data/archive/master.zip), внести изменения и прислать нам их на адрес info@unicode-table.com
+If you have not heard all this words you can easily download [last archive](https://github.com/unicode-table/unicode-table-data/archive/master.zip), make changes and sent to: info@unicode-table.com
 
-В случае, если вы хотите проделать достаточно объёмную работу, лучше обсудить сначала всё с нами:  info@unicode-table.com.
+In case you want to make rather big work it is better to discuss before with us: info@unicode-table.com.
 
-## Соглашения о формате файлов
+## Style editing
 
-Все данные хранятся в виде простых текстовых файлов. Обратите внимание на следующие требования:
+All data is stored in plain text files. Please note the following requirements:
 
- * Кодировка файлов: UTF-8 (обязательно «без BOM»)
- * Переносы строк: в стиле Unix (один символ «\n» вместо двух, как в Windows). Обычно можно насторить в текстовом редакторе.
- * Вместо символа табуляции используйте 4 пробела.
- * Старайтесь избегать лишних пустых строк и пробелов в конце строки.
- * Придерживайтесь формата используемого в исходных файлах.
+ * Encoding: UTF-8 (necessarily «without BOM»)
+ * Newline (EOL): in a Unix style (one symbol «\n» instead of two as a Windows). See a settings of your text editor.
+ * Use 4 Spaces insted of Tab.
+ * Try to avoid extra blank lines and spaces at the end.
+ * Follow the format of source files.
 
-## Структура данных
+## Data structure
 
-Репозиторий содержит два каталога с данными:
-`data` — каталог с основными данными;
-`loc` — локализация текстов на различные языки.
+Repo has two data folders:
+`data` — main data files;
+`loc` — localisation files.
 
-Например, раздел «Кириллица» занимает диапазон символов с `0400` до `04FF`, относится к алфавитам и используется, допустим, в трёх языках: русском, украинском и болгарском. Такие данные, как «диапазон», «тип», «языки» и «страны» описаны один раз в файле `data/sections.txt`.
+For example, section «Cyrillic» use a range from `0400` to `04FF`, belong to alphbets and used in a three languages: Russian, Ukranian, Bulgarian. Such data as «range», «type», «languages» и «countries» defined once in a file `data/sections.txt`.
 
-Название же этого раздела на различных языках: «кириллица» (рус.), «cyrillic» (англ.), «kyrillisch» (нем.) и его описания хранятся в каталоге с локализациями. В `loc/ru/sections.txt` — русская локализация, `loc/en/sections.txt` — английская и т.д.
+The name of the section in a different languages: «кириллица» (Russian), «cyrillic» (English), «kyrillisch» (Deutch) and descriptions stored in a folder with localisation. 
+* `loc/ru/sections.txt` — Rissan localisation,
+* `loc/en/sections.txt` — English localisation,
+* and so on.
 
-## Файлы локализации
+## Localisation files
 
-Каждой языковой версии сайта соответствует отдельный каталог внутри `loc`: `loc/ru`, `loc/en`, `loc/de`.
+Each language version corresponds special folder in `loc`: `loc/ru`, `loc/en`, `loc/de`.
 
-Чтобы перевести сайт на какой-нибудь другой язык (например, на французский), следует создать каталог `loc/fr` и записать туда переводы всех файлов из `loc/en`.
+If you want to translate website to any language (for example French), you have to create `loc/fr` and put down translations of all files from `loc/en`.
 
-На сайте используется следующий принцип: если какие-то данные ещё не переведены на текущий язык, то используется название из английской версии.
+The website uses the following principle: if some data have no translation on a current language, you will show English translation.
 
-## Форматы файлов
+## Files formats
 
-Форматы файлов описаны на отдельных страницах
-
- * [[Файлы данных|ru-data]]
- * [[Файлы переводов|ru-loc]]
- * [[Перевод интерфейса|ru-ui]]
- * [[Настройки поиска|ru-search]]
+ * [[Main data files|ru-data]]
+ * [[Localisation files|ru-loc]]
+ * [[Interface translation|ru-ui]]
+ * [[Search settings|ru-search]]
