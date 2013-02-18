@@ -7,7 +7,7 @@ You can help our project with one of the following ways:
  * Translate it to any language
  * Fix bugs
  * Specify and add current data
- * Add new interesting [symbol sets](http://unicode-table.com/ru/sets/)
+ * Add new interesting [symbol sets](http://unicode-table.com/en/sets/)
  * Write articles about symbols, sections, languages and countries
  * Improve website search
  * Or donate :)
@@ -53,7 +53,7 @@ The website uses the following principle: if some data have no translation on a 
 
 ## Files formats
 
- * [[Main data files|ru-data]]
- * [[Localisation files|ru-loc]]
- * [[Interface translation|ru-ui]]
- * [[Search settings|ru-search]]
+ * [[Main data files|en-data]]
+ * [[Localisation files|en-loc]]
+ * [[Interface translation|en-ui]]
+ * [[Search settings|en-search]]
