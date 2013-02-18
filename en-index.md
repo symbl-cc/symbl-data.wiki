@@ -16,15 +16,15 @@ You can help our project with one of the following ways:
 
 If you know git and have an account on github.com, you can [fork a repo](https://help.github.com/articles/fork-a-repo), make changes and sent `pull request`.
 
-If you have not heard all this words you can easily download [last archive](https://github.com/unicode-table/unicode-table-data/archive/master.zip), make changes and sent to: info@unicode-table.com
+If you have never heard all those words you can just download [last archive](https://github.com/unicode-table/unicode-table-data/archive/master.zip), make changes and sent to: info@unicode-table.com
 
-In case you want to make rather big work it is better to discuss before with us: info@unicode-table.com.
+In a case you want to make rather big work it is better to discuss it before with us: info@unicode-table.com.
 
 ## Style editing
 
-All data is stored in plain text files. Please note the following requirements:
+All data are stored in plain text files. Please note the following requirements:
 
- * Encoding: UTF-8 (necessarily «without BOM»)
+ * Encoding: UTF-8 without BOM
  * Newline (EOL): in a Unix style (one symbol «\n» instead of two as a Windows). See a settings of your text editor.
  * Use 4 Spaces insted of Tab.
  * Try to avoid extra blank lines and spaces at the end.
@@ -38,16 +38,16 @@ Repo has two data folders:
 
 For example, section «Cyrillic» use a range from `0400` to `04FF`, belong to alphbets and used in a three languages: Russian, Ukranian, Bulgarian. Such data as «range», «type», «languages» и «countries» defined once in a file `data/sections.txt`.
 
-The name of the section in a different languages: «кириллица» (Russian), «cyrillic» (English), «kyrillisch» (Deutch) and descriptions stored in a folder with localisation. 
+The name of the section in a different languages: «кириллица» (Russian), «cyrillic» (English), «kyrillisch» (Deutch) and descriptions are stored in a folder with localisation. 
 * `loc/ru/sections.txt` — Rissan localisation,
 * `loc/en/sections.txt` — English localisation,
 * and so on.
 
 ## Localisation files
 
-Each language version corresponds special folder in `loc`: `loc/ru`, `loc/en`, `loc/de`.
+Each language version has special folder in `loc`: `loc/ru`, `loc/en`, `loc/de`.
 
-If you want to translate website to any language (for example French), you have to create `loc/fr` and put down translations of all files from `loc/en`.
+If you want to translate website to any language (for example French), you have to create `loc/fr` folder and put down translations of all files from `loc/en`.
 
 The website uses the following principle: if some data have no translation on a current language, you will show English translation.
 
