@@ -36,15 +36,15 @@ Lines which begin from `#` are comments and been ingrored. Empty lines are ignor
 
 For example two objects: greek alphabet (greek-coptic) and cyrillic.
 
-Описание раздела начинается с «ключа» раздела (`cyrillic`), заключённого в квадратные скобки. 
-За ним идёт список параметров в виде «параметр : значение».
+Section description begin from section key (`cyrillic`) wich is in square brackets.
+Then the list of characteristics in the form of “characteristic : value”.
 
-Ключ объекта используется для двух целей:
+The key of object is used in a several purposes:
 
- * Для ссылки на этот объект из других файлов (например, из файлов локализаций).
- * Для использовании его в качестве URL. Например, http://unicode-table.com/ru/sections/cyrillic/
+ * To link to this object from other files (for example, localisation files).
+ * Yo use it as URL. For example: http://unicode-table.com/en/sections/cyrillic/
 
-Ключ должен быть уникальными и состоять только из латинских букв в нижнем регистре, цифр или знаков дефиса.
+The key should be unique and consist of lowercase latin characters, numerals or hyphens.
 
 Список параметров зависит от того, что описывается. Параметры могут быть обязательными или необязательными. В качестве значения может быть строка или список значений, разделённых запятыми (russian, ukrainian, bulgarian).
 
