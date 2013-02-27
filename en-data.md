@@ -57,7 +57,7 @@ Arguments:
  * `diap` — the diapason (range) of values in `0370:03FF`. The diapasons of the different sections should not intersect.
  * `type` — type (alphabet, abugida). Corresponds to the type of `types.txt`. Not Required.
  * `languages` — list of language that use. Corresponds to the languages of `languages.txt`. Not Required.
- * `countries` — list of countries that use. Corresponds to the languages of `countries.txt`. Not Required.
+ * `countries` — list of countries that use. Corresponds to the countries of `countries.txt`. Not Required.
 
 ## Sets: `sets.txt`
 
@@ -76,7 +76,7 @@ Example:
 ## Types (`types.txt`)
 
 At the moment arguments are not defined.
-So just specify the list of keys.
+So just specified the list of keys.
 
 ```plain
 [abjad]
@@ -87,7 +87,7 @@ So just specify the list of keys.
 ```
 
 ## Languages (`languages.txt`)
-Similarly type have no arguments.
+Similarly `type` have no arguments.
 
 ## Countries (`countries.txt`)
 
@@ -109,7 +109,7 @@ not      : 172
 
 First — the sequence name (without `&` and `;`). Than — decimal code of character.
 
-At the moment used in a search: http://unicode-table.com/ru/search/?q=%26copy%3B
+At the moment used in a search: http://unicode-table.com/en/search/?q=%26copy%3B
 
 ## Control characters (`specs.txt`)
 
@@ -127,7 +127,7 @@ f: 12
 r: 13
 ```
 
-First, sequence of characters without slash. Than — decimal code of character.
+First — the sequence of characters without slash. Than — decimal code of character.
 At the moment used in a search.
 
 ## Adding new objects
@@ -142,4 +142,4 @@ For example you want `cyrillic` refers to `lang-unknown`:
 	languages       : russian, ukrainian, bulgarian, lang-unknown
 ```
 
-You have to create `lang-unknown` in a file `language.txt`, and translate it to all languages in localisation file (at least to the English).
+You have to create `lang-unknown` in a file `language.txt` and translate it to all languages in localisation files (at least to the English).
