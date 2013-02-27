@@ -46,37 +46,37 @@ The key of object is used in a several purposes:
 
 The key should be unique and consist of lowercase latin characters, numerals or hyphens.
 
-Список параметров зависит от того, что описывается. Параметры могут быть обязательными или необязательными. В качестве значения может быть строка или список значений, разделённых запятыми (russian, ukrainian, bulgarian).
+The list of arguments depends on the content. Arguments can be mandatory or optional. The value can be a string or a list of comma-separated values ​​(russian, ukrainian, bulgarian).
 
-Обратите внимание, что в качестве языков и стран используются не их названия (разные в различных языках), а такие же «ключи», задаваемые в файлах `languages.txt` и `countries.txt`.
+Please note, that we  use keys instead of names of counties that can be different in various languages. The keys are defined in the files `languages.txt` and `countries.txt`.
 
-## Разделы: `sections.txt`
+## Sections: `sections.txt`
 
-Параметры:
+Arguments:
 
- * `diap` — диапазон значений в формате `0370:03FF`. Диапазоны различных разделов не должны пересекаться.
- * `type` — тип (алфавит, абугида). Соответствует типу из `types.txt`. Необязателен.
- * `languages` — список языков, где используется. Соответствует языкам из `languages.txt`. Необязателен.
- * `countries` — список стран, где используется. Соответствует странам из `countries.txt`. Необязателен.
+ * `diap` — the diapason (range) of values in `0370:03FF`. The diapasons of the different sections should not intersect.
+ * `type` — type (alphabet, abugida). Corresponds to the type of `types.txt`. Not Required.
+ * `languages` — list of language that use. Corresponds to the languages of `languages.txt`. Not Required.
+ * `countries` — list of countries that use. Corresponds to the languages of `countries.txt`. Not Required.
 
-## Наборы символов: `sets.txt`
+## Sets: `sets.txt`
 
-Используется для страниц http://unicode-table.com/sets/
+Used for pages http://unicode-table.com/sets/
 
-Параметры:
+Arguments:
 
- * `set` — список символов из набора
+ * `set` — list of characters from a set
 
-Например:
+Example:
 ```plain
 [set-abcdef]
     set : a, b, c, d, e, f
 ```
 
-## Типы разделов (`types.txt`)
+## Types (`types.txt`)
 
-На данный момент параметры не определены. 
-Так что просто задаётся список ключей.
+At the moment arguments are not defined.
+So just specify the list of keys.
 
 ```plain
 [abjad]
@@ -86,22 +86,20 @@ The key should be unique and consist of lowercase latin characters, numerals or 
 [alphabet]
 ```
 
-## Языки, используемые в разделах (`languages.txt`)
+## Languages (`languages.txt`)
+Similarly type have no arguments.
 
-Аналогично типам не имеют параметров.
+## Countries (`countries.txt`)
 
-## Страны, где используется разделы символов (`countries.txt`)
+Arguments:
 
-Параметры:
-
- * `map` — координаты точки на карте (на странице раздела). Формат вида `110:75` (`x:y`)
+ * `map` — coordinates of a point on the map (on a section page). Format `110:75` (`x:y`)
 
 ## HTML-entities (`entities.txt`)
 
-HTML-последовательности.
-Например, `&copy;` — знак копирайта.
+For Example, `&copy;` — copyright sign.
 
-Файл имеет более простой формат:
+The file has a simple format:
 ```plain
 copy     : 169
 ordf     : 170
@@ -109,14 +107,14 @@ laquo    : 171
 not      : 172
 ```
 
-Слева название последовательности (без & и ;), справа — десятичный код символа.
+First — the sequence name (without `&` and `;`). Than — decimal code of character.
 
-На данный момент используется в поиске: http://unicode-table.com/ru/search/?q=%26copy%3B
+At the moment used in a search: http://unicode-table.com/ru/search/?q=%26copy%3B
 
-## Управляющие символы (`specs.txt`)
+## Control characters (`specs.txt`)
 
-Описываются символы вроде `\n`, `\t` и т.п.
-Формат файла аналогичен `entities.txt`:
+Characters like `\n`, `\t` etc.
+The file format is similar to `entities.txt`:
 
 ```plain
 0: 0
@@ -129,14 +127,13 @@ f: 12
 r: 13
 ```
 
-Слева последовательности без слеша, справа - десятичный код символа.
+First, sequence of characters without slash. Than — decimal code of character.
+At the moment used in a search.
 
-Используются в поиске.
+## Adding new objects
 
-## Добавление новых объектов
-
-Обратите внимание, что ссылаться можно только на имеющиеся объекты.
-То есть, например, вы хотите, чтобы `cyrillic` ссылался на `lang-unknown`:
+Please note that you can only refer to existing objects.
+For example you want `cyrillic` refers to `lang-unknown`:
 
 ```plain
 [cyrillic]
@@ -145,4 +142,4 @@ r: 13
 	languages       : russian, ukrainian, bulgarian, lang-unknown
 ```
 
-Для этого нужно создать `lang-unknown` в файле `language.txt`, а также сделать к нему все необходимые переводы в файлах локализаций (как минимум в английской версии).
+You have to create `lang-unknown` in a file `language.txt`, and translate it to all languages in localisation file (at least to the English).
