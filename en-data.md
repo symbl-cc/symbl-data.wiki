@@ -32,7 +32,7 @@ For example file `sections.txt`:
 	countries       : russia, ukraine, bulgaria, serbia, macedonia, moldova
 ```
 
-Lines which begin from `#` are comments and been ingrored. Empty lines are ignored as well.
+Lines begining from `#` are comments and been ingrored. Empty lines are ignored as well.
 
 For example two objects: greek alphabet (greek-coptic) and cyrillic.
 
