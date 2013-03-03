@@ -25,7 +25,7 @@ Lines begining from `#` are comments and been ingrored. Empty lines are ignored 
 
 ## Inheritance from English
 
-In the absence of translation any language (for example, in `/loc/ru/sections.txt` no `basic-latin`), the title is taken from the English.
+In the absence of translation any language (for example, in `/loc/ru/sections.txt` no `basic-latin`), the name is taken from the English.
 
 ## The list of files with the names of objects
 
@@ -53,29 +53,26 @@ The file format is the same: «hexadecimal character: name»
 
 Character with Unicode number `1F25` should located in `symbols/1F00.txt`.
 
-Также в этом файле могут указываться синонимы, отделённые от заголовка двоеточием:
+You can specify synonyms of the items in this file as well. Synonym is separated from the header by a colon:
 ```
-00A9 : Знак авторского права : копирайт, copyright
+number : name : synonym
 ```
 
-Заголовком символа `00A9` будет «Знак авторского права».
-Строка же "Копирайт, (с)" является списком синонимов и используется в [[поиске|ru-search]].
+## Descriptions of sections
 
-## Описание разделов
+Text descriptions of sections (displayed on a section page) is located in folder `sections`.
+Each section has it own file.
+For example, `loc/de/sections/cyrillic.txt` - the description of cyrillic on German language.
 
-Текстовые описания разделов (выводится на странице раздела) находится в каталоге `sections`.
-Каждому разделу свой файл.
-Например, `loc/de/sections/cyrillic.txt` - описание кириллицы на немецком языке.
+## Descriptions of characters
 
-## Описания символов
+Similarly to descriptions of sections.
 
-Аналогично описаниям разделов.
+`loc/ru/symbols-desc/0185.txt` — description character with hexadecimal code `0185` on Russian language.
 
-`loc/ru/symbols-desc/0185.txt` — описание символа с шестнадцатиричным кодом `0185` на русском языке.
+## Other
 
-## Остальное
+Moreover, there are files described on a different languages in folders with localisation
 
-Кроме того, в каталогах локализаций присутствуют файлы, описанные на других страницах
-
- * [[Перевод интерфейса|ru-ui]]
- * [[Настройки поиска|ru-search]]
+ * [[Interface translation|ru-ui]]
+ * [[Search settings|ru-search]]
