@@ -23,23 +23,23 @@ Than — translation to a language
 
 Lines begining from `#` are comments and been ingrored. Empty lines are ignored as well.
 
-## Наследование от английской версии
+## Inheritance from English
 
-Если в какой-то версии не успели что-то перевести (например, в `/loc/ru/sections.txt`) отсутствует `basic-latin`, берётся заголовок из английской версии.
+In the absence of translation any language (for example, in `/loc/ru/sections.txt` no `basic-latin`), the title is taken from the English.
 
-## Список файлов с названиями объектов
+## The list of files with the names of objects
 
- * `sections.txt` — названия разделов
- * `sets.txt` — заголовки наборов
- * `types.txt` — типы разделов
- * `languages.txt` — названия языков
- * `countries.txt` — названия стран
+ * `sections.txt` — section names
+ * `sets.txt` — sets names
+ * `types.txt` — types of sections
+ * `languages.txt` — language names
+ * `countries.txt` — country names
 
-## Названия символов
+## The names of characters
 
-Названия символов лежат в каталоге `symbols`, разбитые на файлы по 256 символов.
+The names of characters are located in `symbols` folder, divided into files of 256 characters.
 
-Формат файлов всё тот же: «шестнадцатиричный код символа : название»
+The file format is the same: «hexadecimal character: name»
 ```plain
 2A00 : N-ary circled dot operator
 2A01 : N-ary circled plus operator
@@ -51,7 +51,7 @@ Lines begining from `#` are comments and been ingrored. Empty lines are ignored 
 2A07 : Two logical and operator
 ```
 
-Символ с кодом 1F25 должен располагаться в файле `symbols/1F00.txt`.
+Character with Unicode number `1F25` should located in `symbols/1F00.txt`.
 
 Также в этом файле могут указываться синонимы, отделённые от заголовка двоеточием:
 ```
