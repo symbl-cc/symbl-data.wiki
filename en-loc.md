@@ -74,5 +74,5 @@ Similarly to descriptions of sections.
 
 Moreover, there are files described on a different languages in folders with localisation
 
- * [[Interface translation|ru-ui]]
- * [[Search settings|ru-search]]
+ * [[Interface translation|en-ui]]
+ * [[Search settings|en-search]]
