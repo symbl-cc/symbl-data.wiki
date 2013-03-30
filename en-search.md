@@ -2,41 +2,35 @@
 
 We use search engine called [Sphinx](http://sphinxsearch.com) for indexing database content.
 
-Для каждого символа учитывается (с разной степенью значимости) его заголовок (как на языке поиска, так и на английском), название раздела, десятичный и шестнадцатиричный коды, наборы символов в которые входит и другие данные.
+The character data are searchable: 
+* title (current language and English)
+* section
+* decimal and hexadecimal codes
+* character sets to which it belong
+* other data
 
-Здесь описаны дополнительные файлы, которые можно использовать для настройки поиска.
+The additional files that you can use to customize your search:
 
-## `entities.txt` и `specs.txt`
+## `entities.txt` and `specs.txt`
 
-Эти два файла описаны [[в файлах с данными|ru-data]]. С их помощью можно искать по HTML-сущностям ([&amp;beta;](http://unicode-table.com/ru/search/?q=%26beta%3B)) и по управляющим символам ([\t](http://unicode-table.com/ru/search/?q=\t)).
+These two files are described in [[main data files|en-data]]. With their help, you can search by HTML-entities ([&amp;beta;](http://unicode-table.com/en/search/?q=%26beta%3B)) and control characters ([\t](http://unicode-table.com/en/search/?q=\t)).
 
-## Синонимы символов
+## Synonyms of characters
 
-В файлах локализации символов ([[файлы локализаций|ru-loc]], раздел «Названия символов») можно указывать синонимы к каждому символу:
+In ([[localisation files|en-loc]], section "The names of characters") you can specify synonyms for each character:
 
 ```plain
-00A9 : Знак авторского права : Копирайт, (с)
-2122 : Знак торговой марки : тм
+00A9 : Copyright : (с)
+2122 : Trade mark sign : tm
 ```
 
-Теперь по запросу [копирайт](http://unicode-table.com/ru/search/?q=%D0%BA%D0%BE%D0%BF%D0%B8%D1%80%D0%B0%D0%B9%D1%82) находится знак авторского права.
+## Word forms and lists of stop words
 
-## Словоформы и списки стоп-слов
+In localisation folder are located folder `morph` with files `wordforms.txt` and `stopwords.txt`.
 
-В каталоге локализации находится вложенный каталог `morph` в котором могут быть созданы два файла `wordforms.txt` и `stopwords.txt`.
+The format of these files are described in documentation of Sphinx: [wordforms](http://sphinxsearch.com/docs/2.0.6/conf-wordforms.html), [stopforms](http://sphinxsearch.com/docs/2.0.6/conf-stopwords.html).
 
-Их формат описан в документации по Sphinx: [wordforms](http://sphinxsearch.com/docs/2.0.6/conf-wordforms.html), [stopforms](http://sphinxsearch.com/docs/2.0.6/conf-stopwords.html).
-
-Пример `loc/ru/morph/wordforms.txt`:
+Example `loc/ru/morph/wordforms.txt`:
 ```plain
-сердечко > сердц
-сердечки > сердц
-солнышко > солнц
-стрелочка > стрелк
-собачка > собак
-звездочка > звезд
-значок > символ
-знак > символ
-бакс > доллар
-баксы > доллар
+phone > telephon
 ```
