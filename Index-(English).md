@@ -53,7 +53,7 @@ The website uses the following principle: if some data doesn't has a translated 
 
 ## Files formats
 
- * [[Main data files|en-data]]
- * [[Localisation files|en-loc]]
- * [[Interface translation|en-ui]]
- * [[Search settings|en-search]]
+ * [[Main data files|Data-(English)]]
+ * [[Localisation files|Localisation-(English)]]
+ * [[Interface translation|UI-(English)]]
+ * [[Search settings|Search-(English)]]
