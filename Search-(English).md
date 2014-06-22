@@ -30,7 +30,7 @@ In the localisation folder there is a folder called `morph` with the files `word
 
 The format of these files are described in the documentation of Sphinx:
 * [wordforms](http://sphinxsearch.com/docs/2.0.6/conf-wordforms.html)
-* [stopforms](http://sphinxsearch.com/docs/2.0.6/conf-stopwords.html)
+* [stopwords](http://sphinxsearch.com/docs/2.0.6/conf-stopwords.html)
 
 For example `loc/ru/morph/wordforms.txt`:
 ```plain
