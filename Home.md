@@ -1,5 +1,5 @@
 # Data for unicode-table.com
 
-[[Документация на русском|ru-index]]
+[[Документация на русском|Index-(Russian)]]
 
-[[Documentation in English|en-index]]
+[[Documentation in English|Index-(English)]]
