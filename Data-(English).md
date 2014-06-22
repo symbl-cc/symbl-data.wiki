@@ -11,7 +11,7 @@ Files located in the folder `data`:
  * `specs.txt` — control characters (e.g. `\n`)
 
 These files are only for common data (language independent).
-All names and descriptions are located in [[localisation files|en-loc]].
+All names and descriptions are located in [[localisation files|Localisation-(English)]].
 
 ## Format of files
 
