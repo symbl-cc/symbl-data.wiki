@@ -13,11 +13,11 @@ The additional files that you can use to customize your search:
 
 ## `entities.txt` and `specs.txt`
 
-These two files are described in [[main data files|en-data]]. With their help, you can search by HTML-entities ([&amp;beta;](http://unicode-table.com/en/search/?q=%26beta%3B)) and control characters ([\t](http://unicode-table.com/en/search/?q=\t)).
+These two files are described in [[main data files|Data-(English)]]. With their help, you can search by HTML-entities ([&amp;beta;](http://unicode-table.com/en/search/?q=%26beta%3B)) and control characters ([\t](http://unicode-table.com/en/search/?q=\t)).
 
 ## Synonyms of characters
 
-In ([[localisation files|en-loc]], section "The names of characters") you can specify synonyms for each character:
+In ([[localisation files|Localisation-(English)]], section "The names of characters") you can specify synonyms for each character:
 
 ```plain
 00A9 : Copyright : (с)
