@@ -13,11 +13,11 @@ Dalszemu dostosowaniu wyszukiwania służą pliki:
 
 ## `entities.txt` oraz `specs.txt`
 
-Obydwa są opisane w [[głównych danych|Data-(English)]]. Z ich pomocą, możesz wyszukiwać po encjach HTML (np. [`&amp;beta;`](http://unicode-table.com/en/search/?q=%26beta%3B)) jak i po znakach kontrolnych (np. [`\t`](http://unicode-table.com/en/search/?q=\t)).
+Obydwa są opisane w [[głównych danych|Data-(Polish)]]. Z ich pomocą, możesz wyszukiwać po encjach HTML (np. [`&amp;beta;`](http://unicode-table.com/en/search/?q=%26beta%3B)) jak i po znakach kontrolnych (np. [`\t`](http://unicode-table.com/en/search/?q=\t)).
 
 ## Synonimy znaków
 
-W ([[tłumaczeniach|Localisation-(English)]], sekcja "Nazwy znaków") możesz podać synonimy dla każdego znaku:
+W ([[tłumaczeniach|Localisation-(Polish)]], sekcja "Nazwy znaków") możesz podać synonimy dla każdego znaku:
 
 ```plain
 00A9 : Copyright : (с)
