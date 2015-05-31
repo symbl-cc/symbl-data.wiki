@@ -3,3 +3,6 @@
 [[Документация на русском|Index-(Russian)]]
 
 [[Documentation in English|Index-(English)]]
+
+[[Polska dokumentacja|Index-(Polish)]]
+
