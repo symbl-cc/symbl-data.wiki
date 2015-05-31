@@ -7,7 +7,7 @@ Projektowi można pomóc:
  * Tłumacząc go na dowolny język
  * Poprawiając błędy
  * Dodając bieżące dane
- * Dodając nowe i ciekawe [zestawy symboli](http://unicode-table.com/en/sets/)
+ * Dodając nowe i ciekawe [zestawy symboli](http://unicode-table.com/pl/sets/)
  * Pisząc artykuły o symbolach, sekcjach, językach i krajach
  * Poprawiając wyszukiwanie na stronie
  * Dotując go :)
@@ -20,7 +20,7 @@ Jeśli te słowa są Ci obce, ściągnij [najświeższe archiwum](https://github
 
 Przy dużych zmianach lepiej a priori porozmawiać o nich z nami: info@unicode-table.com.
 
-## Styl
+## Wymagania stylistyczne przy edycji
 
 Wszystkie dane są w zwykłych plikach tekstowych. Wymagania do tychże:
 
