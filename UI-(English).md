@@ -1,6 +1,6 @@
 ## Localisation of the interface
 
-Texts used in the interface of the website are discribed in this files in the `interface.txt` file in the localisation folder.
+Texts used in the interface of the website are described in this files in the `interface.txt` file in the localisation folder.
 For example, `loc/ru/interface.txt` — Russian interface localisation.
 
 Format of the file `interface.txt`:
