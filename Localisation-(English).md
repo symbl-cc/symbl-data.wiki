@@ -20,7 +20,7 @@ ipa-extensions     : IPA Extentions
 
 First the section key (see [[Main data files|Data-(English)]]), then the translation.
 
-Lines beginning with a `#` are comments and are ingrored. Empty lines are ignored as well.
+Lines beginning with a `#` are comments and are ignored. Empty lines are ignored as well.
 
 ## Inheritance from English
 
@@ -36,9 +36,9 @@ In the absence of translation any language (for example, in `/loc/ru/sections.tx
 
 ## The names of characters
 
-The names of characters are located in the `symbols` folder, divided into files of 256 characters.
+The names of characters are located in the `symbols` folder, divided into 256 characters per file.
 
-The file format is the same: `hexadecimal unicode number : name`
+The file format is the same: `hexadecimal Unicode number : name`
 ```plain
 2A00 : N-ary circled dot operator
 2A01 : N-ary circled plus operator
@@ -71,7 +71,7 @@ These are similar to the descriptions of sections.
 
 ## Other
 
-Moreover, there are files described on different languages in folders with localisation
+Moreover, there are files described in different languages in other localisation folders
 
  * [[Interface translation|UI-(English)]]
  * [[Search settings|Search-(English)]]
