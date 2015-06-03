@@ -10,14 +10,14 @@ Pliki w folderze `data`:
  * `countries.txt` — kraje sekcji
  * `specs.txt` — znaki kontrolne (jak `\n`)
 
-Te pliki zawierają jedynie dane wspólne dla wszystkich języków (lub niezależne od języków).
+Te pliki zawierają jedynie dane wspólne dla wszystkich języków (i niezależne od języków).
 Wszystkie nazwy i opisy umieszczone są w [[tłumaczeniach|Localisation-(Polish)]].
 
 ## Format plików
 
 Na przykładzie `sections.txt`:
 ```plain
-# Sections params
+# Parametry sekcji
 
 [greek-coptic]
 	diap            : 0370:03FF
@@ -45,36 +45,36 @@ Klucz obiektu ma:
 
 Klucz powinien być unikatowy i składać się z małych znaków łacińskiego alfabetu, cyfr i myślników.
 
-The list of arguments depends on the content. Arguments can be mandatory or optional. The value can be a string or a list of comma-separated values ​​(e.g. `russian, ukrainian, bulgarian`).
+Listy argumentów zależą od zawartości. Argumenty mogą być obowiązkowe lub opcjonalne. Wartościami mogą być teksty (dla programistów, typ: string) lub lista wartości odseparowanych od siebie przecinkami ​​(np. `russian, ukrainian, bulgarian`).
 
-Please note that we use keys instead of names of counties that can be different in various languages. The keys are defined in the files `languages.txt` and `countries.txt`.
+Uwaga: używamy kluczy miast nazw krajów, ponieważ te różnią się w różnych językach. Klucze zdefiniowane są w plikach `languages.txt` oraz `countries.txt`.
 
-## Sections (`sections.txt`)
+## Sekcje (`sections.txt`)
 
-Arguments:
+Argumenty:
 
  * `diap` — the diapason (range) of the values (e.g. `0370:03FF`). The diapasons of different sections should not intersect.
  * `type` — type (e.g. `alphabet` or `abugida`). Corresponds to the types of `types.txt`. Not Required.
  * `languages` — a list of languages that use the symbols in this section. Corresponds to the languages of `languages.txt`. Not Required.
  * `countries` — a list of countries that use the symbols in this section. Corresponds to the countries of `countries.txt`. Not Required.
 
-## Sets (`sets.txt`)
+## Zbiory (`sets.txt`)
 
-Used for pages (http://unicode-table.com/sets/)
+Wykorzystywane na stronie (http://unicode-table.com/sets/)
 
-Arguments:
+Argumenty:
 
- * `set` — a list of characters in this set
+ * `set` — lista znaków w tym zbiorze
 
-Example:
+Przykład:
 ```plain
 [set-abcdef]
     set : a, b, c, d, e, f
 ```
 
-## Types (`types.txt`)
+## Typy (`types.txt`)
 
-At the moment there are no arguments defined, so just specify the list of keys.
+Na ten moment nie mają zdefiniowanych argumentów, zatem tylko podaj listę kluczy.
 
 ```plain
 [abjad]
@@ -84,21 +84,21 @@ At the moment there are no arguments defined, so just specify the list of keys.
 [alphabet]
 ```
 
-## Languages (`languages.txt`)
+## Języki (`languages.txt`)
 
-Similarly to `type`, these have no arguments.
+Podobnie do `typów`, nie mają argumentów.
 
-## Countries (`countries.txt`)
+## Kraje (`countries.txt`)
 
-Arguments:
+Argumenty:
 
  * `map` — the coordinates of this country. Format: `x:y` (e.g. `110:75`)
 
-## HTML-entities (`entities.txt`)
+## Encje HTML (`entities.txt`)
 
-For Example: `&copy;` — copyright sign.
+Przykład: `&copy;` — znak zastrzeżenia praw autorskich, ang. `copyright`.
 
-The file has a simple format:
+Format pliku jest prosty:
 ```plain
 copy     : 169
 ordf     : 170
