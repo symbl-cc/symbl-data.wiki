@@ -20,15 +20,10 @@ By przetłumaczyć interfejs do nowego języka musisz skopiować `loc/en/interf
 Łamanie linii (wstawianie znaku końca linii) jest niedozwolone (jeśli musisz wpisać długi tekst, spójrz poniżej).
 Linie rozpoczynane `#` to komentarze - są one ignorowane, podobnie jak puste linie.
 
-You can use placeholders in your phrases (e.g. `%s`). 
+Możesz użyć zastępników w swoich frazach (jak `%s`). 
 
 Na przykład:
 ```plain
 search_total: Total: %s
 ```
-This phrase shows the number of characters that were found on the search page. `%s` is replaced by this number. When you translate phrases like this, you should keep the placeholder and put it to the correct part of the sentence.
-
-
-## Bloki tłumaczeń
-
-Długie teksty wymagające tłumaczenia przechowywane są w folderze `blocks`. Np., rosyjska wersja strony "About" znajduje się tu: `/loc/ru/blocks/about.txt`.
+Powyższa fraza pokazuje ilość znaków znalezionych na stronie wyszukiwania. `%s` jest zastępowane przez tą ilość. Gdy tłumaczysz takie frazy, pozostaw zastępnik, jedynie (jeśli trzeba) przemieść go w odpowiednie miejsce w przetłumaczonej wersji.
