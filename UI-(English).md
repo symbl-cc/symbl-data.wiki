@@ -27,8 +27,3 @@ For example:
 search_total: Total: %s
 ```
 This phrase shows the number of characters that were found on the search page. `%s` is replaced by this number. When you translate phrases like this, you should keep the placeholder and put it to the correct part of the sentence.
-
-
-## Block of localisation
-
-Big texts that need to be translated are stored in the folder `blocks`. For example, the Russian version of the page "About" is located here: `/loc/ru/blocks/about.txt`.
