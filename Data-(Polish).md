@@ -53,10 +53,10 @@ Uwaga: używamy kluczy miast nazw krajów, ponieważ te różnią się w różny
 
 Argumenty:
 
- * `diap` — the diapason (range) of the values (e.g. `0370:03FF`). The diapasons of different sections should not intersect.
- * `type` — type (e.g. `alphabet` or `abugida`). Corresponds to the types of `types.txt`. Not Required.
- * `languages` — a list of languages that use the symbols in this section. Corresponds to the languages of `languages.txt`. Not Required.
- * `countries` — a list of countries that use the symbols in this section. Corresponds to the countries of `countries.txt`. Not Required.
+ * `diap` — diapazon, zakres wartości (np. `0370:03FF`). Zakresy różnych sekcji nie powinny się na siebie nakładać.
+ * `type` — typ (np. `alphabet` lub `abugida`). Odpowiada typom z pliku `types.txt`. Niewymagany.
+ * `languages` — lista języków używających symboli z tej sekcji. Odpowiada językom z `languages.txt`. Niewymagana.
+ * `countries` — lista krajów używających symboli z tej sekcji. Odpowiada językom z `countries.txt`. Niewymagana.
 
 ## Zbiory (`sets.txt`)
 
@@ -92,7 +92,7 @@ Podobnie do `typów`, nie mają argumentów.
 
 Argumenty:
 
- * `map` — the coordinates of this country. Format: `x:y` (e.g. `110:75`)
+ * `map` — koordynaty danego kraju. Format: `x:y` (e.g. `110:75`)
 
 ## Encje HTML (`entities.txt`)
 
@@ -106,14 +106,14 @@ laquo    : 171
 not      : 172
 ```
 
-First the sequence name (without `&` and `;`), then the decimal code of the character.
+Wpierw nazwa encji (bez `&` i `;`), potem dziesiętny kod znaku.
 
-At the moment used in searches: http://unicode-table.com/en/search/?q=%26copy%3B
+Używane w wyszukiwaniach: http://unicode-table.com/en/search/?q=%26copy%3B
 
-## Control characters (`specs.txt`)
+## Znaki specjalne (`specs.txt`)
 
-These are characters like `\n`, `\t` etc.
-The file format is similar to `entities.txt`:
+Znaki typu `\n`, `\t` etc.
+Format pliku podobny do `entities.txt`:
 
 ```plain
 0: 0
@@ -126,13 +126,13 @@ f: 12
 r: 13
 ```
 
-First the sequence of characters without the slash, then the decimal code of character.
-This is also used for searching.
+Wpierw nazwa sekwencji znaków bez ukośnika, potem dziesiętny kod znaku.
+Także te są wykorzystywane w wyszukiwaniach.
 
-## Adding new objects
+## Dodawanie nowych obiektów
 
-Please note that you can only refer to existing objects.
-For example, if you want `cyrillic` to refer to `lang-unknown`:
+Pamiętaj: możesz odnosić się tylko do istniejących obiektów.
+Np. chcąc, by `cyrillic` odnosiła się do `lang-unknown`:
 
 ```plain
 [cyrillic]
@@ -141,4 +141,4 @@ For example, if you want `cyrillic` to refer to `lang-unknown`:
 	languages       : russian, ukrainian, bulgarian, lang-unknown
 ```
 
-You have to create `lang-unknown` in `languages.txt` and translate it to as many languages in the localisation files as possible (at least to English).
+Musisz stworzyć `lang-unknown` w `languages.txt` i przetłumaczyć go do jak największej liczby języków w plikach lokalizacyjnych jak to możliwe (a już na pewno do angielskiego).
