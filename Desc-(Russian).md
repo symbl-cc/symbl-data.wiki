@@ -8,9 +8,9 @@
 Например, описание раздела cyrillic на немецком языке может располагаться в одном из следующих файлов:
 
 ```
-loc/de/sections/cyrillic.txt
-loc/de/sections/cyrillic.html
-loc/de/sections/cyrillic.axyml
+loc/de/blocks/cyrillic.txt
+loc/de/blocks/cyrillic.html
+loc/de/blocks/cyrillic.axyml
 ```
 
 А символа U+1F2E на русском в одном из следующих:
@@ -84,8 +84,8 @@ loc/ru/symbols-desc/1F2E.axyml
 Ссылка на раздел:
 
 ```
-[SECTION:cyrillic] - ссылка на кириллицу. В качестве заголовка "кириллица".
-[SECTION:cyrillic свой заголовок] - свой заголовок.
+[BLOCK:cyrillic] - ссылка на кириллицу. В качестве заголовка "кириллица".
+[BLOCK:cyrillic свой заголовок] - свой заголовок.
 ```
 
 Тег `[BLOCK]` - синоним тега `[SECTION]`.
