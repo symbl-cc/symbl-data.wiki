@@ -33,23 +33,23 @@ Co jeszcze o nim mozna napisać?
 
 ### HTML
 
-Любой HTML-форматирование без ограничений.
-Однако, нужно следить за тем, чтобы не разрушить вёрстку всей страницы.
+Używaj dowolnych znaczników HTMLa, bez ograniczeń.
+Jednakże, zważ przy tym, by nie zepsuć czcionek na całej stronie.
 
-### Разметка AxyML
+### AxyML (ang. Markup Language)
 
-Простая разметка, позволяющая форматировать текст с помощью подобия BB-кодов:
+Proste znakowanie, pozwala formatować tekst z pomocą quasi-BB-kodów:
 
 ```
-Этот текст -
-будет выведен, как отдельный абзац.
+Ten tekst -
+będzie widziany, jak oddzielny paragraf.
 
-Абзацы отделяются пустыми строками.
+Paragfary oddzielamy pustymi liniami.
 
-Простое форматирование: [B]жирный текст[/B] и [I]курсивный[/I].
+Proste formatowanie: [B]pogrubienie[/B] i [I]kursywa[/I].
 ```
 
-Можно вставлять ссылки:
+Można wstawiać odsyłacze:
 
 ```
 [http://unicode-table.com] - выведет ссылку на сайт. Текстом будет сама ссылка.
