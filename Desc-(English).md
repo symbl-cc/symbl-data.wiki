@@ -25,8 +25,8 @@ loc/en/symbols-desc/1F2E.axyml
 Plain text without any visual design and links. You can edit text by line breaks.
 
 ```
-This is a charachter.
-This is a history of the charachter.
+This is a character.
+This is a history of the character.
 ```
 
 ### HTML
