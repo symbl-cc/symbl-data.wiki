@@ -28,17 +28,17 @@ Formatowanie tekstu osiągasz przez łamanie linii.
 
 ```
 Oto prosty znak.
-Co jeszcze o nim mozna napisać?
+Co jeszcze o nim można napisać?
 ```
 
 ### HTML
 
 Używaj dowolnych znaczników HTMLa, bez ograniczeń.
-Jednakże, zważ przy tym, by nie zepsuć czcionek na całej stronie.
+Jednakże, zważ przy tym, by nie zepsuć układu strony.
 
 ### AxyML
 
-Prosty język znaczników (ang. Markup Language), pozwala formatować tekst z pomocą quasi-BB-kodów:
+Prosty język znaczników (ang. Markup Language), który pozwala formatować tekst z pomocą quasi-BB-kodów:
 
 ```
 Ten tekst -
@@ -59,7 +59,7 @@ Można wstawiać odsyłacze:
 Albo tak:
 
 ```
-[URL http://yandex.ru Yandex]
+[URL http://wp.pl WP]
 ```
 
 Można wstawiać linki względne, zaczynając je od dwukropka:
@@ -76,28 +76,21 @@ Znacznik `[U]` wstawia link do strony znaku (w bieżącej językowej wersji).
 ```
 [U:1f2e] - link do strony symbolu 1F2E. W tekście odsyłacza będzie sam znak "Ἦ".
 [U:1f2e *] - tekst linka zawiera "U+1F2E".
-[U:1f2e #] - nagłówek: "Греческая заглавная буква эта с псили и периспоменти".
-[U:1f2e *#] - nagłówek: "U+1F2E: Греческая заглавная буква эта с псили и периспоменти".
-[U:1f2e Twój tekst] - dowolny nagłówek, jaki podałeś.
+[U:1f2e #] - tekst linka zawierać będzie nagłówek: "Duża grecka litera eta z psi i perispomeni".
+[U:1f2e *#] - tekst linka zawierać będzie nagłówek i kod znaku: "U+1F2E: Duża grecka litera eta z psi i perispomeni".
+[U:1f2e Twój tekst] - dowolny tekst jaki podałeś.
 ```
-
-http://unicode-table.com/en/00B5/
-[U:00B5]
-[U:00B5 *]
-[U:00B5 qq]
-
-
 
 Odsyłacz do bloku:
 
 ```
-[BLOCK:cyrillic] - do cyrylicy. В качестве заголовка "кириллица".
-[BLOCK:cyrillic свой заголовок] - свой заголовок.
+[BLOCK:cyrillic] - do cyrylicy. Tekstem odsyłacza będzie "cyrillic".
+[BLOCK:cyrillic Twój tekst] - Twój tekst.
 ```
 
 Znacznik `[BLOCK]` - synonim znacznika `[SECTION]`.
 
-Znacznik `[SET]` - analogicznie dla наборов.
+Znacznik `[SET]` - analogicznie dla zbiorów znaków.
 
 ```
 [SET:hearts-symbols serduszka]
