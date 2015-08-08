@@ -36,15 +36,15 @@ Co jeszcze o nim mozna napisać?
 Używaj dowolnych znaczników HTMLa, bez ograniczeń.
 Jednakże, zważ przy tym, by nie zepsuć czcionek na całej stronie.
 
-### AxyML (ang. Markup Language)
+### AxyML
 
-Proste znakowanie, pozwala formatować tekst z pomocą quasi-BB-kodów:
+Prosty język znaczników (ang. Markup Language), pozwala formatować tekst z pomocą quasi-BB-kodów:
 
 ```
 Ten tekst -
 będzie widziany, jak oddzielny paragraf.
 
-Paragfary oddzielamy pustymi liniami.
+Paragrafy oddzielamy pustymi liniami.
 
 Proste formatowanie: [B]pogrubienie[/B] i [I]kursywa[/I].
 ```
@@ -52,47 +52,53 @@ Proste formatowanie: [B]pogrubienie[/B] i [I]kursywa[/I].
 Można wstawiać odsyłacze:
 
 ```
-[http://unicode-table.com] - выведет ссылку на сайт. Текстом будет сама ссылка.
-[http://unicode-table.com UT] - Текстом будет "UT".
+[http://unicode-table.com] - odsyłacz do strony. Tekstem odsyłacza jest sam URL strony.
+[http://unicode-table.com UT] - Tu tekstem będzie "UT".
 ```
 
-Либо так:
+Albo tak:
 
 ```
-[URL http://yandex.ru Яндекс]
+[URL http://yandex.ru Yandex]
 ```
 
-Можно вставлять относительные ссылки, начиная их с двоеточия:
+Można wstawiać linki względne, zaczynając je od dwukropka:
 
 ```
-[URL :sets/hearts-symbols Сердечки] - ссылка на http://unicode-table.com/ru/sets/hearts-symbols/
-(если вы сейчас в русской версии).
+[URL :sets/hearts-symbols serduszka] - odsyła do http://unicode-table.com/ru/sets/hearts-symbols/
+(jeśli akurat oglądasz rosyjską wersję).
 ```
 
-#### Ссылки на страницы символы, разделов и т.п.
+#### Odsyłacze do stron symboli, bloków itp.
 
-Тег `[U]` вставляет ссылку на страницу символа (в текущей языковой версии).
-
-```
-[U:1f2e] - ссылка на страницу символа 1F2E. В качестве текста ссылки будет сам символ "Ἦ".
-[U:1f2e *] - в качестве текста будет "U+1F2E".
-[U:1f2e #] - заголовок: "Греческая заглавная буква эта с псили и периспоменти".
-[U:1f2e *#] - заголовок: "U+1F2E: Греческая заглавная буква эта с псили и периспоменти".
-[U:1f2e свой заголовок] - любой заголовок, какой захотите.
-```
-
-Ссылка на раздел:
+Znacznik `[U]` wstawia link do strony znaku (w bieżącej językowej wersji).
 
 ```
-[BLOCK:cyrillic] - ссылка на кириллицу. В качестве заголовка "кириллица".
+[U:1f2e] - link do strony symbolu 1F2E. W tekście odsyłacza będzie sam znak "Ἦ".
+[U:1f2e *] - tekst linka zawiera "U+1F2E".
+[U:1f2e #] - nagłówek: "Греческая заглавная буква эта с псили и периспоменти".
+[U:1f2e *#] - nagłówek: "U+1F2E: Греческая заглавная буква эта с псили и периспоменти".
+[U:1f2e Twój tekst] - dowolny nagłówek, jaki podałeś.
+```
+
+http://unicode-table.com/en/00B5/
+[U:00B5]
+[U:00B5 *]
+[U:00B5 qq]
+
+
+
+Odsyłacz do bloku:
+
+```
+[BLOCK:cyrillic] - do cyrylicy. В качестве заголовка "кириллица".
 [BLOCK:cyrillic свой заголовок] - свой заголовок.
 ```
 
-Тег `[BLOCK]` - синоним тега `[SECTION]`.
+Znacznik `[BLOCK]` - synonim znacznika `[SECTION]`.
 
-Тег `[SET]` - аналогично для наборов.
+Znacznik `[SET]` - analogicznie dla наборов.
 
 ```
-[SET:hearts-symbols сердечки]
+[SET:hearts-symbols serduszka]
 ```
-
