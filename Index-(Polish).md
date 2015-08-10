@@ -54,6 +54,7 @@ Jeżeli jakieś dane nie mają tłumaczenia w bieżacym języku, na stronie poj
 ## Format plików
 
  * [[Główne dane|Data-(Polish)]]
+ * [[Pliki znaków i bloków|Desc-(Polish)]]
  * [[Tłumaczenie|Localisation-(Polish)]]
  * [[Tłumaczenie interfejsu|UI-(Polish)]]
  * [[Ustawienia wyszukiwarki|Search-(Polish)]]
