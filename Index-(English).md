@@ -54,6 +54,7 @@ The website uses the following principle: if some data doesn't has a translated 
 ## Files formats
 
  * [[Main data files|Data-(English)]]
+ * [[Block and character files|Desc-(English)]]
  * [[Localisation files|Localisation-(English)]]
  * [[Interface translation|UI-(English)]]
  * [[Search settings|Search-(English)]]
