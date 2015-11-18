@@ -26,7 +26,7 @@ All data are stored in plain text files. Please note the following requirements:
 
  * Encoding: UTF-8 without BOM
  * Newline (EOL): in a Unix style (one symbol «\n» instead of two as in Windows). See settings of your text editor.
- * Use 4 Spaces insted of Tab.
+ * Use 4 Spaces instead of Tab.
  * Try to avoid extra blank lines and spaces at the end.
  * Follow the format of the source files.
 
@@ -36,14 +36,14 @@ The repo has two data folders:
 `data` — main data files;
 `loc` — localisation files.
 
-For example, section "Cyrillic" uses a range from `0400` to `04FF`, belongs to alphabets and is used in three languages: Russian, Ukranian and Bulgarian. Such data as "range", "type", "languages" and "countries" are defined in a file `data/sections.txt`.
+For example, section "Cyrillic" uses a range from `0400` to `04FF`, belongs to alphabets and is used in three languages: Russian, Ukrainian and Bulgarian. Such data as "range", "type", "languages" and "countries" are defined in a file `data/sections.txt`.
 
-The name of the section in a different languages (e.g. "кириллица" (Russian), "cyrillic" (English), "kyrillisch" (German)) and descriptions are stored in a folder with localisation. 
-* `loc/ru/sections.txt` — Russian localisation,
-* `loc/en/sections.txt` — English localisation,
+The name of the section in a different languages (e.g. "кириллица" (Russian), "cyrillic" (English), "kyrillisch" (German)) and descriptions are stored in a folder with localization. 
+* `loc/ru/sections.txt` — Russian localization,
+* `loc/en/sections.txt` — English localization,
 * and so on.
 
-## Localisation files
+## Localization files
 
 Each language version has special folder in `loc`: `loc/ru`, `loc/en`, `loc/de`.
 
@@ -55,6 +55,6 @@ The website uses the following principle: if some data doesn't has a translated 
 
  * [[Main data files|Data-(English)]]
  * [[Block and character files|Desc-(English)]]
- * [[Localisation files|Localisation-(English)]]
+ * [[Localization files|Localization-(English)]]
  * [[Interface translation|UI-(English)]]
  * [[Search settings|Search-(English)]]
