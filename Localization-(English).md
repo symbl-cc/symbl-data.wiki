@@ -1,9 +1,9 @@
-## Localisation files
+## Localization files
 
-Localisation files are located in separate folders:
+Localization files are located in separate folders:
 
- * `loc/ru` — Russian localisation files
- * `loc/en` — English localisation files
+ * `loc/ru` — Russian localization files
+ * `loc/en` — English localization files
  * etc
 
 Format of files (for example `sections.txt`):
@@ -15,7 +15,7 @@ basic-latin        : Basic Latin
 latin-1-supplement : Latin-1 Supplement
 latin-extended-A   : Latin extended A
 latin-extended-B   : Latin extended B
-ipa-extensions     : IPA Extentions
+ipa-extensions     : IPA Extensions
 ```
 
 First the section key (see [[Main data files|Data-(English)]]), then the translation.
@@ -71,7 +71,7 @@ These are similar to the descriptions of sections.
 
 ## Other
 
-Moreover, there are files described in different languages in other localisation folders
+Moreover, there are files described in different languages in other localization folders
 
  * [[Interface translation|UI-(English)]]
  * [[Search settings|Search-(English)]]
