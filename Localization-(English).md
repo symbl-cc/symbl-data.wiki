@@ -1,9 +1,9 @@
-## Localization files
+## Localisation files
 
-Localization files are located in separate folders:
+Localisation files are located in separate folders:
 
- * `loc/ru` — Russian localization files
- * `loc/en` — English localization files
+ * `loc/ru` — Russian localisation files
+ * `loc/en` — English localisation files
  * etc
 
 Format of files (for example `sections.txt`):
@@ -71,7 +71,7 @@ These are similar to the descriptions of sections.
 
 ## Other
 
-Moreover, there are files described in different languages in other localization folders
+Moreover, there are files described in different languages in other localisation folders
 
  * [[Interface translation|UI-(English)]]
  * [[Search settings|Search-(English)]]
