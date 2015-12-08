@@ -38,12 +38,12 @@ The repo has two data folders:
 
 For example, section "Cyrillic" uses a range from `0400` to `04FF`, belongs to alphabets and is used in three languages: Russian, Ukrainian and Bulgarian. Such data as "range", "type", "languages" and "countries" are defined in a file `data/sections.txt`.
 
-The name of the section in a different languages (e.g. "кириллица" (Russian), "cyrillic" (English), "kyrillisch" (German)) and descriptions are stored in a folder with localization. 
-* `loc/ru/sections.txt` — Russian localization,
-* `loc/en/sections.txt` — English localization,
+The name of the section in a different languages (e.g. "кириллица" (Russian), "cyrillic" (English), "kyrillisch" (German)) and descriptions are stored in a folder with localisation. 
+* `loc/ru/sections.txt` — Russian localisation,
+* `loc/en/sections.txt` — English localisation,
 * and so on.
 
-## Localization files
+## Localisation files
 
 Each language version has special folder in `loc`: `loc/ru`, `loc/en`, `loc/de`.
 
@@ -55,6 +55,6 @@ The website uses the following principle: if some data doesn't has a translated 
 
  * [[Main data files|Data-(English)]]
  * [[Block and character files|Desc-(English)]]
- * [[Localization files|Localization-(English)]]
+ * [[Localisation files|Localisation-(English)]]
  * [[Interface translation|UI-(English)]]
  * [[Search settings|Search-(English)]]
