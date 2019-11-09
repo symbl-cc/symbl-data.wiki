@@ -6,3 +6,4 @@
 
 [[Polska dokumentacja|Index-(Polish)]]
 
+[[Documentation en français|Index-(French)]]
