@@ -10,7 +10,7 @@ Les fichiers qui se trouvent sous le dossier `data`:
  * `countries.txt` — sections par pays
  * `specs.txt` — caractères de contrôle (par ex. `\n`)
 
-Ces fichiers ne sont que pour les données communes (c'est-à-dire indépendantes de langue). Tous les noms et descriptions se trouve dans [[fichiers de localisation|Localisation-(French)]]
+Ces fichiers ne sont que pour les données communes (c'est-à-dire indépendantes de langue). Tous les noms et descriptions se trouvent dans [[fichiers de localisation|Localisation-(French)]]
 
 ## Format de fichiers
 
@@ -31,29 +31,29 @@ Par exemple, le fichier `sections.txt`:
 	countries       : russia, ukraine, bulgaria, serbia, macedonia, moldova
 ```
 
-Les lignes commençantes par `#` sont des commentaires et doivent être ignorés. Les lignes vides s'ignorent également.
+Les lignes commençantes par `#` sont des commentaires et doivent être ignorées. Les lignes vides s'ignorent également.
 
-Par exemple, deux objets : les alphabets grècque et cyrillique.
+Par exemple, deux objets : les alphabets grec et cyrillique.
 
 Les descriptions de sections commencent avec la clé de section (`cyrillic`) qui est en crochets.
-Ensuite, une liste de caractéristiques sous la forme `characteristic : value`.
+Ensuite, une liste de caractéristiques sous la forme `caractéristique : valeur`.
 
 La clé de l'objet a plusieurs buts :
 
  * Pour faire un lien à partir de cet objet depuis d'autres objets (par exemple, des fichiers de localisation).
- * Pour l'utiliser en URL. Par exemple: http://unicode-table.com/en/sections/cyrillic/
+ * Pour être utilisée en URL. Par exemple: http://unicode-table.com/en/sections/cyrillic/
 
-La clé doit être unique et se composer de caractères minuscules latins, chiffres our traits d'union.
+La clé doit être unique et se composer de caractères minuscules latins, chiffres et / ou traits d'union.
 
 La liste d'arguments dépend du contenu. Les arguments peuvent être obligatoires ou facultatifs. La valeur peut être une chaîne ou une liste de valeurs délimitées par virgules (par ex. `russian, ukrainian, bulgarian`).
 
-Veuillez noter que nous utilisons des clés au lieu de noms de pays qui peuvent être differents selon la langue. Les clés sont définies dans les fichiers `languages.txt` et `countries.txt`.
+Veuillez noter que nous utilisons des clés au lieu de noms de pays qui peuvent être différents selon la langue. Les clés sont définies dans les fichiers `languages.txt` et `countries.txt`.
 
 ## Sections (`sections.txt`)
 
 Arguments :
 
- * `diap` - la diapason (gamme) de valeurs (par ex. `0370:03FF`). Les diapasons de différentes sections ne doivent pas s'intersecter.
+ * `diap` - le diapason (gamme) de valeurs (par ex. `0370:03FF`). Les diapasons de différentes sections ne doivent pas s'intersecter.
  * `type` - type (par ex. `alphabet` ou `abugida`). Correspond aux types de `types.txt`. Facultatif.
  * `languages` - une liste de langues qui utilisent les symboles dans cette section. Correspond aux langues de `languages.txt`. Facultatif.
  * `countries` - une list de pays qui utilisent les symboles dans cette section. Correspond aux pays de `countries.txt`. Facultatif.
@@ -64,7 +64,7 @@ Utilisé pour les pages (http://unicode-table.com/sets/)
 
 Arguments : 
 
-* `set` - une list de caractères dans cet ensemble
+* `set` - une liste de caractères dans cet ensemble
 
 Example:
 ```plain
@@ -113,7 +113,7 @@ En ce moment, s'utilise dans les recherches : http://unicode-table.com/en/search
 ## Caractères de contrôle (`specs.txt`)
 
 Ce sont des caractères comme `\n`, `\t` etc.
-Le format du fichier est similaire à `entitites.txt` :
+Le format du fichier est similaire à `entities.txt` :
 
 ```plain
 0: 0
@@ -126,7 +126,7 @@ f: 12
 r: 13
 ```
 
-D'abord, la séquence de caractères sans la barre oblique, ensuite le code décimal du caractère.
+D'abord, la séquence de caractères sans barre oblique, ensuite le code décimal du caractère.
 Ceci s'utilise également pour les recherches.
 
 ## Ajout de nouveaux objets
