@@ -2,7 +2,7 @@
 
 Les descriptions pour les caractères et les blocs se trouvent en fichiers différents.
 
-Il y a 3 formats de fichier : texte brut, HTML et balisage d'AxyML. Le format est déterminé par l'extension du fichier.
+Il y a 3 formats de fichier : texte brut, HTML et balisage AxyML. Le format est déterminé par l'extension du fichier.
 
 Par exemple. Une description du bloc cyrillique en langue allemande se trouve dans un des fichiers suivants : 
 
@@ -31,9 +31,9 @@ This is a history of the character.
 
 ### HTML
 
-Formattage HTML sans limitation. Cependant, prenez soin de ne pas détruire la mise en page de la page entière.
+Formatage HTML sans limitation. Cependant, prenez soin de ne pas détruire la mise en page de la page entière.
 
-### AxyML markup
+### Balisage AxyML
 
 Balisage facile pour modifier le texte comme des codes BB.
 
@@ -59,7 +59,7 @@ OU :
 [URL http://google.com Google]
 ```
 
-Vous pouvez aussi créer des liens rélatifs. Les liens rélatifs commencent avec un deux-points :
+Vous pouvez aussi créer des liens relatifs. Les liens relatifs commencent avec un deux-points :
 
 ```
 [URL :sets/hearts-symbols Hearts] - link to http://unicode-table.com/en/sets/hearts-symbols/
