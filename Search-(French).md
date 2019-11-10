@@ -11,9 +11,9 @@ Les données sur les caractères sont recherchables :
 
 Il y a de fichiers additionnels que vous pouvez utiliser pour personnaliser votre recherche :
 
-## `entities.txt` and `specs.txt`
+## `entities.txt` et `specs.txt`
 
-Ces deux fichiers sont décrites dans [[fichiers de données principales|Data-(French)]]. Avec ces deux fichiers, vous pouvez rechercher par entité caractère de HTML (par ex. [`&amp;beta;`](http://unicode-table.com/en/search/?q=%26beta%3B)) et manipuler les caractères de contrôle (par ex. [`\t`](http://unicode-table.com/en/search/?q=\t)).
+Ces deux fichiers sont décrits dans [[fichiers de données principales|Data-(French)]]. Avec ces deux fichiers, vous pouvez rechercher par entité caractère de HTML (par ex. [`&amp;beta;`](http://unicode-table.com/en/search/?q=%26beta%3B)) et manipuler les caractères de contrôle (par ex. [`\t`](http://unicode-table.com/en/search/?q=\t)).
 
 ## Synonymes des caractères
 
@@ -24,11 +24,11 @@ Dans ([[fichiers de localisation|Localisation-(French)]], section "Noms des cara
 2122 : Trade mark sign : tm
 ```
 
-## Formes des mots et listes de mots vides
+## Formes des mots et listes des mots vides
 
 Dans le dossier de localisation il y un dossier qui s'appelle `morph` avec les fichiers `wordforms.txt` et `stopwords.txt`.
 
-Le format de ces fichiers sont décrites dans la documentation de Sphinx :
+Les formats de ces fichiers sont décrits dans la documentation de Sphinx :
 * [formes de mots](http://sphinxsearch.com/docs/2.0.6/conf-wordforms.html)
 * [mots vides](http://sphinxsearch.com/docs/2.0.6/conf-stopwords.html)
 
