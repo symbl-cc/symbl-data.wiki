@@ -47,7 +47,7 @@ Nazwa sekcji w różnych językach (np. "кириллица" (rosyjski), "cyrill
 
 Każdy język ma własny folder w `loc`: `loc/ru`, `loc/en`, `loc/de`, `loc/pl`.
 
-Chcąc przetłumaczyć stronę na np. język francuski, musisz stworzyć folder `loc/fr` i umieścić tam polskie wersje wszystkich plików z `loc/en`.
+Chcąc przetłumaczyć stronę na np. język francuski, musisz stworzyć folder `loc/fr` i umieścić tam francuskie wersje wszystkich plików z `loc/en`.
 
 Jeżeli jakieś dane nie mają tłumaczenia w bieżacym języku, na stronie pojawi się wersja angielska.
 
