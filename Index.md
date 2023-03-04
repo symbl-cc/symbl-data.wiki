@@ -1,6 +1,6 @@
-``## Data and unicode-table.com localisation
+``## SYMBL.CC Data
 
-This is the repository of [Unicode Character Table](http://unicode-table.com/en/).
+This is the repository of [SYMBL.CC](https://symbl.cc/).
 
 You can help our project with one of the following ways:
 
