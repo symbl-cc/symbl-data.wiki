@@ -7,7 +7,7 @@ You can help our project with one of the following ways:
  * Translate it to any language
  * Fix bugs
  * Specify and add current data
- * Add new interesting [symbol sets](http://unicode-table.com/en/sets/)
+ * Add new interesting [symbol sets](https://symbl.cc/en/collections/)
  * Write articles about symbols, sections, languages and countries
  * Improve website search
  * Or donate :)
@@ -16,9 +16,9 @@ You can help our project with one of the following ways:
 
 If you know git and have an account on github.com, you can [fork a repo](https://help.github.com/articles/fork-a-repo), make changes and sent `pull request`.
 
-If you have never heard all those words you can just download the [latest archive](https://github.com/unicode-table/unicode-table-data/archive/master.zip), make changes and send it to: info@unicode-table.com
+If you have never heard all those words you can just download the [latest archive](https://github.com/unicode-table/unicode-table-data/archive/master.zip), make changes and send it to: cc@symbl.cc
 
-In a case you want to make rather big changes it is better to discuss them beforehand with us: info@unicode-table.com.
+In a case you want to make rather big changes it is better to discuss them beforehand with us: cc@symbl.cc.
 
 ## Style editing
 
